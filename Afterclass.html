@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Background</title>
+
+    <style>
+        @keyframes bgChange {
+            0% {
+                background-color: red;
+            }
+
+            25% {
+                background-color: yellow;
+            }
+
+            50% {
+                background-color: blue;
+            }
+
+            75% {
+                background-color: green;
+            }
+
+            100% {
+                background-color: red;
+            }
+        }
+    </style>
+</head>
+
+<body style="margin:0; height:100vh;">
+
+    <div style="
+    height:100vh;
+    width:100%;
+    padding:20px;
+    box-sizing:border-box;
+    animation:bgChange 6s infinite;
+    background-image:url('ball.jpg');
+    background-repeat:no-repeat;
+    background-position:top right;
+    background-size:150px;
+">
+        <h2>Cascading Effect</h2>
+        <h4>Background Effect</h4>
+        <p>
+            In this activity, you will get introduced with different cascading effects used in CSS
+        </p>
+    </div>
+
+</body>
+
+</html>
